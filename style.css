@@ -1,0 +1,65 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+
+
+header {
+  display: flex;
+  justify-content: center;
+  background-color: #e4e4e4;
+}
+
+header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  list-style: none;
+  height: 70px;
+}
+
+
+header nav ul li a {
+  text-decoration: none;
+  color: black;
+  border-bottom: 2px solid transparent;
+  transition: 0.5s; 
+}
+
+
+header nav ul li:hover{
+    border-bottom: 2px solid black;
+    transform: scale(1.2);
+}
+
+section{
+    display: flex;
+}
+
+.title{
+    padding: 60px;
+    margin-top: 100px;
+}
+
+.title h1{
+    padding: 20px;
+    font-size: 50px;
+    margin-left: 200px;
+    animation: bounce 2s infinite;
+}
+
+.photo-blob{
+    position: relative;
+    height: 550px;
+}
+
+.photo-cs{
+    position: absolute;
+    width: 150px;
+    right: 210px;
+    top: 260px;
+    animation: swing 2s infinite ;
+}
